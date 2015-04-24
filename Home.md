@@ -1,4 +1,4 @@
-Welcome to the Cplus wiki!
+# Welcome to the Cplus wiki!
 
 My is Headmax, and is a little projet on C++.
 
